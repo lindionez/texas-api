@@ -19,7 +19,7 @@ const linksData = [
   },
   {
     name: "Texas Público👾",
-    url: "https://wa.me/554498355819?&text=/menufree%20(%20Envie%20novamente%20em%20alguns%20minutos%20caso%20n%C3%A3o%20responda%20)",
+    url: "https://wa.me/553284957241?&text=/menufree%20(%20Envie%20novamente%20em%20alguns%20minutos%20caso%20n%C3%A3o%20responda%20)",
     colorClass: "roxineo",
     icon: `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
                   <path fill="currentColor"
